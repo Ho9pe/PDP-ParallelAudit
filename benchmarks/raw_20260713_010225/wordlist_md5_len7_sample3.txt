@@ -1,0 +1,43 @@
+===========================================
+   ParallelAudit (core) - OpenMP Password Auditor
+   CSE 4211 - Parallel & Distributed Processing
+===========================================
+OpenMP enabled. Max available threads: 16
+
+--- Step 1: Target hash ---
+1) Enter a hash directly
+2) Generate a hash from plaintext (Hash Generator)
+Choice [1-2]: Hash type - 1) MD5  2) SHA1 [1-2]: Enter plaintext to hash: Generated MD5 hash: 1673ee3d4ad7331c004062130dab34e1
+
+Thread count to use for parallel runs [default 4]: 
+--- Stage 1: Dictionary Attack (data/wordlist.txt) ---
+
+----- Stage 1: Dictionary Attack -----
+Version      Time(s)    WordsTried     Result    
+Serial       0.002000   3758           bianca1   
+Parallel     0.003000   25743          bianca1   
+Serial rate  : 1879136 hashes/s
+Parallel rate: 8580940 hashes/s
+Threads used : 8
+Speedup      : 0.667x
+Efficiency   : 0.083 (speedup / threads)
+
+=========== SUMMARY ===========
+Password CRACKED: "bianca1"  (found by: Dictionary stage)
+
+Run 1/2/4/8-thread benchmark sweep on the stage that succeeded? (y/n): 
+===== Benchmark sweep: Dictionary Attack =====
+Each result is the median of 5 measured runs after one warm-up.
+Threads    Median(s)    Speedup    Efficiency   Hashes/s      
+1          0.001000     2.000      2.000        3758272       
+2          0.001000     2.000      1.000        7566744       
+4          0.001000     2.000      0.500        13048835      
+8          0.002000     1.000      0.125        13426473      
+
+Speedup graph (scaled, max=2.00x):
+ 1 thread(s) | ################################################## 2.000x
+ 2 thread(s) | ################################################# 2.000x
+ 4 thread(s) | ################################################# 2.000x
+ 8 thread(s) | ######################### 1.000x
+
+Done.

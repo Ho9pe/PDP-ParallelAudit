@@ -1,0 +1,7 @@
+{
+  "stage_csv": "v:\\RUET\\4-2\\CSE 4211 - Parallel and Distributed Processing\\Assignment\\parallelaudit\\benchmarks\\stage_results_20260713_010225.csv",
+  "sweep_csv": "v:\\RUET\\4-2\\CSE 4211 - Parallel and Distributed Processing\\Assignment\\parallelaudit\\benchmarks\\sweep_results_20260713_010225.csv",
+  "stage_rows": 176,
+  "sweep_rows": 276,
+  "cases_without_sweep": []
+}

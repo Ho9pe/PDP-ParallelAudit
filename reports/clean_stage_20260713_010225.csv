@@ -1,0 +1,177 @@
+case,source,hash_type,charset,password_length,plaintext,stage,version,time_seconds,words_tried,result,threads,speedup,efficiency,rate_hashes_per_second,time_seconds_clean,stage_short
+digit_md5_len4,generated,md5,digit,4,9998,Stage 1: Dictionary Attack,serial,0.034,99839,not found,1,1.0,1.0,2936448.0,0.034,Dictionary
+digit_md5_len4,generated,md5,digit,4,9998,Stage 1: Dictionary Attack,parallel,0.009,99839,not found,8,3.778,0.472,11093439.0,0.009,Dictionary
+digit_md5_len4,generated,md5,digit,4,9998,Stage 2: Brute Force Attack,serial,0.004,9999,9998,1,1.0,1.0,2499782.0,0.004,Brute Force
+digit_md5_len4,generated,md5,digit,4,9998,Stage 2: Brute Force Attack,parallel,0.0,9954,9998,8,0.0,0.0,0.0,,Brute Force
+digit_md5_len5,generated,md5,digit,5,99998,Stage 1: Dictionary Attack,serial,0.035,99839,not found,1,1.0,1.0,2852555.0,0.035,Dictionary
+digit_md5_len5,generated,md5,digit,5,99998,Stage 1: Dictionary Attack,parallel,0.008,99839,not found,8,4.375,0.547,12480036.0,0.008,Dictionary
+digit_md5_len5,generated,md5,digit,5,99998,Stage 2: Brute Force Attack,serial,0.035,99999,99998,1,1.0,1.0,2857127.0,0.035,Brute Force
+digit_md5_len5,generated,md5,digit,5,99998,Stage 2: Brute Force Attack,parallel,0.007,99999,99998,8,5.0,0.625,14285634.0,0.007,Brute Force
+digit_md5_len6,generated,md5,digit,6,100002,Stage 1: Dictionary Attack,serial,0.035,99839,not found,1,1.0,1.0,2852536.0,0.035,Dictionary
+digit_md5_len6,generated,md5,digit,6,100002,Stage 1: Dictionary Attack,parallel,0.008,99839,not found,8,4.375,0.547,12479664.0,0.008,Dictionary
+digit_md5_len6,generated,md5,digit,6,100002,Stage 2: Brute Force Attack,serial,0.039,100003,100002,1,1.0,1.0,2564177.0,0.039,Brute Force
+digit_md5_len6,generated,md5,digit,6,100002,Stage 2: Brute Force Attack,parallel,0.056,821296,100002,8,0.696,0.087,14666001.0,0.056,Brute Force
+digit_md5_len7,generated,md5,digit,7,0100000,Stage 1: Dictionary Attack,serial,0.035,99839,not found,1,1.0,1.0,2852555.0,0.035,Dictionary
+digit_md5_len7,generated,md5,digit,7,0100000,Stage 1: Dictionary Attack,parallel,0.009,99839,not found,8,3.889,0.486,11093145.0,0.009,Dictionary
+digit_md5_len7,generated,md5,digit,7,0100000,Stage 2: Brute Force Attack,serial,0.037,100001,0100000,1,1.0,1.0,2702734.0,0.037,Brute Force
+digit_md5_len7,generated,md5,digit,7,0100000,Stage 2: Brute Force Attack,parallel,0.052,879954,0100000,8,0.712,0.089,16922177.0,0.052,Brute Force
+digit_md5_len8,generated,md5,digit,8,00100000,Stage 1: Dictionary Attack,serial,0.035,99839,not found,1,1.0,1.0,2852555.0,0.035,Dictionary
+digit_md5_len8,generated,md5,digit,8,00100000,Stage 1: Dictionary Attack,parallel,0.008,99839,not found,8,4.375,0.547,12480036.0,0.008,Dictionary
+digit_md5_len8,generated,md5,digit,8,00100000,Stage 2: Brute Force Attack,serial,0.036,100001,00100000,1,1.0,1.0,2777805.0,0.036,Brute Force
+digit_md5_len8,generated,md5,digit,8,00100000,Stage 2: Brute Force Attack,parallel,0.055,825260,00100000,8,0.655,0.082,15004774.0,0.055,Brute Force
+alpha_md5_len4,generated,md5,alpha,4,frye,Stage 1: Dictionary Attack,serial,0.036,99839,not found,1,1.0,1.0,2773305.0,0.036,Dictionary
+alpha_md5_len4,generated,md5,alpha,4,frye,Stage 1: Dictionary Attack,parallel,0.008,99839,not found,8,4.5,0.563,12480036.0,0.008,Dictionary
+alpha_md5_len4,generated,md5,alpha,4,frye,Stage 2: Brute Force Attack,serial,0.036,100001,frye,1,1.0,1.0,2777805.0,0.036,Brute Force
+alpha_md5_len4,generated,md5,alpha,4,frye,Stage 2: Brute Force Attack,parallel,0.015,286550,frye,8,2.4,0.3,19103503.0,0.015,Brute Force
+alpha_md5_len5,generated,md5,alpha,5,afrye,Stage 1: Dictionary Attack,serial,0.035,99839,not found,1,1.0,1.0,2852536.0,0.035,Dictionary
+alpha_md5_len5,generated,md5,alpha,5,afrye,Stage 1: Dictionary Attack,parallel,0.008,99839,not found,8,4.375,0.547,12479664.0,0.008,Dictionary
+alpha_md5_len5,generated,md5,alpha,5,afrye,Stage 2: Brute Force Attack,serial,0.037,100001,afrye,1,1.0,1.0,2702734.0,0.037,Brute Force
+alpha_md5_len5,generated,md5,alpha,5,afrye,Stage 2: Brute Force Attack,parallel,0.044,713948,afrye,8,0.841,0.105,16226124.0,0.044,Brute Force
+alpha_md5_len6,generated,md5,alpha,6,aafrye,Stage 1: Dictionary Attack,serial,0.036,99839,not found,1,1.0,1.0,2773305.0,0.036,Dictionary
+alpha_md5_len6,generated,md5,alpha,6,aafrye,Stage 1: Dictionary Attack,parallel,0.008,99839,not found,8,4.5,0.563,12480036.0,0.008,Dictionary
+alpha_md5_len6,generated,md5,alpha,6,aafrye,Stage 2: Brute Force Attack,serial,0.036,100001,aafrye,1,1.0,1.0,2777805.0,0.036,Brute Force
+alpha_md5_len6,generated,md5,alpha,6,aafrye,Stage 2: Brute Force Attack,parallel,0.078,865473,aafrye,8,0.462,0.058,11095798.0,0.078,Brute Force
+alpha_md5_len7,generated,md5,alpha,7,aaafrye,Stage 1: Dictionary Attack,serial,0.035,99839,not found,1,1.0,1.0,2852536.0,0.035,Dictionary
+alpha_md5_len7,generated,md5,alpha,7,aaafrye,Stage 1: Dictionary Attack,parallel,0.009,99839,not found,8,3.889,0.486,11093145.0,0.009,Dictionary
+alpha_md5_len7,generated,md5,alpha,7,aaafrye,Stage 2: Brute Force Attack,serial,0.036,100001,aaafrye,1,1.0,1.0,2777805.0,0.036,Brute Force
+alpha_md5_len7,generated,md5,alpha,7,aaafrye,Stage 2: Brute Force Attack,parallel,0.543,957340,aaafrye,8,0.066,0.008,1763057.0,0.543,Brute Force
+alnum_md5_len4,generated,md5,alnum,4,cff2,Stage 1: Dictionary Attack,serial,0.036,99839,not found,1,1.0,1.0,2773305.0,0.036,Dictionary
+alnum_md5_len4,generated,md5,alnum,4,cff2,Stage 1: Dictionary Attack,parallel,0.008,99839,not found,8,4.5,0.562,12479664.0,0.008,Dictionary
+alnum_md5_len4,generated,md5,alnum,4,cff2,Stage 2: Brute Force Attack,serial,0.036,100001,cff2,1,1.0,1.0,2777805.0,0.036,Brute Force
+alnum_md5_len4,generated,md5,alnum,4,cff2,Stage 2: Brute Force Attack,parallel,0.046,864391,cff2,8,0.783,0.098,18791107.0,0.046,Brute Force
+alnum_md5_len5,generated,md5,alnum,5,acff2,Stage 1: Dictionary Attack,serial,0.037,99839,not found,1,1.0,1.0,2698356.0,0.037,Dictionary
+alnum_md5_len5,generated,md5,alnum,5,acff2,Stage 1: Dictionary Attack,parallel,0.008,99839,not found,8,4.625,0.578,12479664.0,0.008,Dictionary
+alnum_md5_len5,generated,md5,alnum,5,acff2,Stage 2: Brute Force Attack,serial,0.037,100001,acff2,1,1.0,1.0,2702717.0,0.037,Brute Force
+alnum_md5_len5,generated,md5,alnum,5,acff2,Stage 2: Brute Force Attack,parallel,0.049,704472,acff2,8,0.755,0.094,14376972.0,0.049,Brute Force
+alnum_md5_len6,generated,md5,alnum,6,aacff2,Stage 1: Dictionary Attack,serial,0.036,99839,not found,1,1.0,1.0,2773305.0,0.036,Dictionary
+alnum_md5_len6,generated,md5,alnum,6,aacff2,Stage 1: Dictionary Attack,parallel,0.007,99839,not found,8,5.143,0.643,14262776.0,0.007,Dictionary
+alnum_md5_len6,generated,md5,alnum,6,aacff2,Stage 2: Brute Force Attack,serial,0.036,100001,aacff2,1,1.0,1.0,2777805.0,0.036,Brute Force
+alnum_md5_len6,generated,md5,alnum,6,aacff2,Stage 2: Brute Force Attack,parallel,0.164,670877,aacff2,8,0.22,0.027,4090713.0,0.164,Brute Force
+special_md5_len4,generated,md5,special,4,++++,Stage 1: Dictionary Attack,serial,0.036,99839,not found,1,1.0,1.0,2773305.0,0.036,Dictionary
+special_md5_len4,generated,md5,special,4,++++,Stage 1: Dictionary Attack,parallel,0.008,99839,not found,8,4.5,0.562,12479664.0,0.008,Dictionary
+special_md5_len4,generated,md5,special,4,++++,Stage 2: Brute Force Attack,serial,0.013,38416,++++,1,1.0,1.0,2955074.0,0.013,Brute Force
+special_md5_len4,generated,md5,special,4,++++,Stage 2: Brute Force Attack,parallel,0.003,38416,++++,8,4.333,0.542,12805244.0,0.003,Brute Force
+special_md5_len5,generated,md5,special,5,#(&#=,Stage 1: Dictionary Attack,serial,0.035,99839,not found,1,1.0,1.0,2852536.0,0.035,Dictionary
+special_md5_len5,generated,md5,special,5,#(&#=,Stage 1: Dictionary Attack,parallel,0.008,99839,not found,8,4.375,0.547,12479664.0,0.008,Dictionary
+special_md5_len5,generated,md5,special,5,#(&#=,Stage 2: Brute Force Attack,serial,0.035,100001,#(&#=,1,1.0,1.0,2857184.0,0.035,Brute Force
+special_md5_len5,generated,md5,special,5,#(&#=,Stage 2: Brute Force Attack,parallel,0.012,232104,#(&#=,8,2.917,0.365,19341865.0,0.012,Brute Force
+special_md5_len6,generated,md5,special,6,!#(&#=,Stage 1: Dictionary Attack,serial,0.035,99839,not found,1,1.0,1.0,2852536.0,0.035,Dictionary
+special_md5_len6,generated,md5,special,6,!#(&#=,Stage 1: Dictionary Attack,parallel,0.008,99839,not found,8,4.375,0.547,12480036.0,0.008,Dictionary
+special_md5_len6,generated,md5,special,6,!#(&#=,Stage 2: Brute Force Attack,serial,0.036,100001,!#(&#=,1,1.0,1.0,2777805.0,0.036,Brute Force
+special_md5_len6,generated,md5,special,6,!#(&#=,Stage 2: Brute Force Attack,parallel,0.055,801402,!#(&#=,8,0.655,0.082,14570928.0,0.055,Brute Force
+special_md5_len7,generated,md5,special,7,!!#(&#=,Stage 1: Dictionary Attack,serial,0.036,99839,not found,1,1.0,1.0,2773305.0,0.036,Dictionary
+special_md5_len7,generated,md5,special,7,!!#(&#=,Stage 1: Dictionary Attack,parallel,0.008,99839,not found,8,4.5,0.563,12480036.0,0.008,Dictionary
+special_md5_len7,generated,md5,special,7,!!#(&#=,Stage 2: Brute Force Attack,serial,0.036,100001,!!#(&#=,1,1.0,1.0,2777805.0,0.036,Brute Force
+special_md5_len7,generated,md5,special,7,!!#(&#=,Stage 2: Brute Force Attack,parallel,0.049,617795,!!#(&#=,8,0.735,0.092,12608055.0,0.049,Brute Force
+special_md5_len8,generated,md5,special,8,!!!#(&#=,Stage 1: Dictionary Attack,serial,0.036,99839,not found,1,1.0,1.0,2773305.0,0.036,Dictionary
+special_md5_len8,generated,md5,special,8,!!!#(&#=,Stage 1: Dictionary Attack,parallel,0.008,99839,not found,8,4.5,0.562,12479664.0,0.008,Dictionary
+special_md5_len8,generated,md5,special,8,!!!#(&#=,Stage 2: Brute Force Attack,serial,0.036,100001,!!!#(&#=,1,1.0,1.0,2777805.0,0.036,Brute Force
+special_md5_len8,generated,md5,special,8,!!!#(&#=,Stage 2: Brute Force Attack,parallel,0.147,718851,!!!#(&#=,8,0.245,0.031,4890140.0,0.147,Brute Force
+all_md5_len4,generated,md5,all,4,arx8,Stage 1: Dictionary Attack,serial,0.036,99839,not found,1,1.0,1.0,2773305.0,0.036,Dictionary
+all_md5_len4,generated,md5,all,4,arx8,Stage 1: Dictionary Attack,parallel,0.008,99839,not found,8,4.5,0.563,12480036.0,0.008,Dictionary
+all_md5_len4,generated,md5,all,4,arx8,Stage 2: Brute Force Attack,serial,0.037,100001,arx8,1,1.0,1.0,2702734.0,0.037,Brute Force
+all_md5_len4,generated,md5,all,4,arx8,Stage 2: Brute Force Attack,parallel,0.046,676780,arx8,8,0.804,0.101,14712607.0,0.046,Brute Force
+all_md5_len5,generated,md5,all,5,aarx8,Stage 1: Dictionary Attack,serial,0.036,99839,not found,1,1.0,1.0,2773323.0,0.036,Dictionary
+all_md5_len5,generated,md5,all,5,aarx8,Stage 1: Dictionary Attack,parallel,0.008,99839,not found,8,4.5,0.563,12480036.0,0.008,Dictionary
+all_md5_len5,generated,md5,all,5,aarx8,Stage 2: Brute Force Attack,serial,0.036,100001,aarx8,1,1.0,1.0,2777805.0,0.036,Brute Force
+all_md5_len5,generated,md5,all,5,aarx8,Stage 2: Brute Force Attack,parallel,0.201,729398,aarx8,8,0.179,0.022,3628846.0,0.201,Brute Force
+wordlist_md5_len4_sample1,wordlist,md5,wordlist,4,puff,Stage 1: Dictionary Attack,serial,0.035,98027,puff,1,1.0,1.0,2800765.0,0.035,Dictionary
+wordlist_md5_len4_sample1,wordlist,md5,wordlist,4,puff,Stage 1: Dictionary Attack,parallel,0.005,82034,puff,8,7.0,0.875,16406424.0,0.005,Dictionary
+wordlist_md5_len4_sample2,wordlist,md5,wordlist,4,1025,Stage 1: Dictionary Attack,serial,0.008,22093,1025,1,1.0,1.0,2761661.0,0.008,Dictionary
+wordlist_md5_len4_sample2,wordlist,md5,wordlist,4,1025,Stage 1: Dictionary Attack,parallel,0.004,66677,1025,8,2.0,0.25,16668471.0,0.004,Dictionary
+wordlist_md5_len4_sample3,wordlist,md5,wordlist,4,sven,Stage 1: Dictionary Attack,serial,0.017,50174,sven,1,1.0,1.0,2951419.0,0.017,Dictionary
+wordlist_md5_len4_sample3,wordlist,md5,wordlist,4,sven,Stage 1: Dictionary Attack,parallel,0.002,2851,sven,8,8.501,1.063,1425603.0,0.002,Dictionary
+wordlist_md5_len4_sample4,wordlist,md5,wordlist,4,8787,Stage 1: Dictionary Attack,serial,0.022,62473,8787,1,1.0,1.0,2839672.0,0.022,Dictionary
+wordlist_md5_len4_sample4,wordlist,md5,wordlist,4,8787,Stage 1: Dictionary Attack,parallel,0.001,525,8787,8,22.002,2.75,525038.0,0.001,Dictionary
+wordlist_md5_len4_sample5,wordlist,md5,wordlist,4,vika,Stage 1: Dictionary Attack,serial,0.005,11840,vika,1,1.0,1.0,2368059.0,0.005,Dictionary
+wordlist_md5_len4_sample5,wordlist,md5,wordlist,4,vika,Stage 1: Dictionary Attack,parallel,0.008,98367,vika,8,0.625,0.078,12296033.0,0.008,Dictionary
+wordlist_md5_len4_sample6,wordlist,md5,wordlist,4,file,Stage 1: Dictionary Attack,serial,0.021,60367,file,1,1.0,1.0,2874632.0,0.021,Dictionary
+wordlist_md5_len4_sample6,wordlist,md5,wordlist,4,file,Stage 1: Dictionary Attack,parallel,0.006,85638,file,8,3.5,0.437,14272900.0,0.006,Dictionary
+wordlist_md5_len4_sample7,wordlist,md5,wordlist,4,tiff,Stage 1: Dictionary Attack,serial,0.019,53824,tiff,1,1.0,1.0,2832870.0,0.019,Dictionary
+wordlist_md5_len4_sample7,wordlist,md5,wordlist,4,tiff,Stage 1: Dictionary Attack,parallel,0.004,39909,tiff,8,4.75,0.594,9977378.0,0.004,Dictionary
+wordlist_md5_len4_sample8,wordlist,md5,wordlist,4,1987,Stage 1: Dictionary Attack,serial,0.001,2565,1987,1,1.0,1.0,2565186.0,0.001,Dictionary
+wordlist_md5_len4_sample8,wordlist,md5,wordlist,4,1987,Stage 1: Dictionary Attack,parallel,0.002,24925,1987,8,0.5,0.062,12461918.0,0.002,Dictionary
+wordlist_md5_len4_sample9,wordlist,md5,wordlist,4,1918,Stage 1: Dictionary Attack,serial,0.028,78606,1918,1,1.0,1.0,2807369.0,0.028,Dictionary
+wordlist_md5_len4_sample9,wordlist,md5,wordlist,4,1918,Stage 1: Dictionary Attack,parallel,0.003,32792,1918,8,9.334,1.167,10931459.0,0.003,Dictionary
+wordlist_md5_len4_sample10,wordlist,md5,wordlist,4,9000,Stage 1: Dictionary Attack,serial,0.025,71890,9000,1,1.0,1.0,2875589.0,0.025,Dictionary
+wordlist_md5_len4_sample10,wordlist,md5,wordlist,4,9000,Stage 1: Dictionary Attack,parallel,0.006,71696,9000,8,4.167,0.521,11949250.0,0.006,Dictionary
+wordlist_md5_len5_sample1,wordlist,md5,wordlist,5,spice,Stage 1: Dictionary Attack,serial,0.008,22521,spice,1,1.0,1.0,2815161.0,0.008,Dictionary
+wordlist_md5_len5_sample1,wordlist,md5,wordlist,5,spice,Stage 1: Dictionary Attack,parallel,0.005,78097,spice,8,1.6,0.2,15619787.0,0.005,Dictionary
+wordlist_md5_len5_sample2,wordlist,md5,wordlist,5,lanie,Stage 1: Dictionary Attack,serial,0.023,63869,lanie,1,1.0,1.0,2776913.0,0.023,Dictionary
+wordlist_md5_len5_sample2,wordlist,md5,wordlist,5,lanie,Stage 1: Dictionary Attack,parallel,0.003,10945,lanie,8,7.667,0.958,3648308.0,0.003,Dictionary
+wordlist_md5_len5_sample3,wordlist,md5,wordlist,5,monty,Stage 1: Dictionary Attack,serial,0.004,9692,monty,1,1.0,1.0,2423031.0,0.004,Dictionary
+wordlist_md5_len5_sample3,wordlist,md5,wordlist,5,monty,Stage 1: Dictionary Attack,parallel,0.005,64738,monty,8,0.8,0.1,12947921.0,0.005,Dictionary
+wordlist_md5_len5_sample4,wordlist,md5,wordlist,5,jeans,Stage 1: Dictionary Attack,serial,0.035,99778,jeans,1,1.0,1.0,2850793.0,0.035,Dictionary
+wordlist_md5_len5_sample4,wordlist,md5,wordlist,5,jeans,Stage 1: Dictionary Attack,parallel,0.007,99729,jeans,8,5.0,0.625,14247062.0,0.007,Dictionary
+wordlist_md5_len5_sample5,wordlist,md5,wordlist,5,44444,Stage 1: Dictionary Attack,serial,0.001,2188,44444,1,1.0,1.0,2188159.0,0.001,Dictionary
+wordlist_md5_len5_sample5,wordlist,md5,wordlist,5,44444,Stage 1: Dictionary Attack,parallel,0.002,16426,44444,8,0.5,0.063,8213595.0,0.002,Dictionary
+wordlist_md5_len5_sample6,wordlist,md5,wordlist,5,robin,Stage 1: Dictionary Attack,serial,0.001,4181,robin,1,1.0,1.0,4181303.0,0.001,Dictionary
+wordlist_md5_len5_sample6,wordlist,md5,wordlist,5,robin,Stage 1: Dictionary Attack,parallel,0.004,46076,robin,8,0.25,0.031,11519148.0,0.004,Dictionary
+wordlist_md5_len5_sample7,wordlist,md5,wordlist,5,swiss,Stage 1: Dictionary Attack,serial,0.025,70191,swiss,1,1.0,1.0,2807656.0,0.025,Dictionary
+wordlist_md5_len5_sample7,wordlist,md5,wordlist,5,swiss,Stage 1: Dictionary Attack,parallel,0.004,55009,swiss,8,6.25,0.781,13752427.0,0.004,Dictionary
+wordlist_md5_len5_sample8,wordlist,md5,wordlist,5,ben10,Stage 1: Dictionary Attack,serial,0.009,26121,ben10,1,1.0,1.0,2902313.0,0.009,Dictionary
+wordlist_md5_len5_sample8,wordlist,md5,wordlist,5,ben10,Stage 1: Dictionary Attack,parallel,0.002,7534,ben10,8,4.5,0.562,3766824.0,0.002,Dictionary
+wordlist_md5_len5_sample9,wordlist,md5,wordlist,5,sarge,Stage 1: Dictionary Attack,serial,0.017,49614,sarge,1,1.0,1.0,2918477.0,0.017,Dictionary
+wordlist_md5_len5_sample9,wordlist,md5,wordlist,5,sarge,Stage 1: Dictionary Attack,parallel,0.007,94549,sarge,8,2.429,0.304,13507059.0,0.007,Dictionary
+wordlist_md5_len5_sample10,wordlist,md5,wordlist,5,lorie,Stage 1: Dictionary Attack,serial,0.034,92596,lorie,1,1.0,1.0,2723399.0,0.034,Dictionary
+wordlist_md5_len5_sample10,wordlist,md5,wordlist,5,lorie,Stage 1: Dictionary Attack,parallel,0.004,54180,lorie,8,8.5,1.063,13545174.0,0.004,Dictionary
+wordlist_md5_len6_sample1,wordlist,md5,wordlist,6,zoulou,Stage 1: Dictionary Attack,serial,0.016,44810,zoulou,1,1.0,1.0,2800619.0,0.016,Dictionary
+wordlist_md5_len6_sample1,wordlist,md5,wordlist,6,zoulou,Stage 1: Dictionary Attack,parallel,0.005,61959,zoulou,8,3.2,0.4,12392107.0,0.005,Dictionary
+wordlist_md5_len6_sample2,wordlist,md5,wordlist,6,pr1nce,Stage 1: Dictionary Attack,serial,0.034,96417,pr1nce,1,1.0,1.0,2835781.0,0.034,Dictionary
+wordlist_md5_len6_sample2,wordlist,md5,wordlist,6,pr1nce,Stage 1: Dictionary Attack,parallel,0.005,65836,pr1nce,8,6.8,0.85,13167526.0,0.005,Dictionary
+wordlist_md5_len6_sample3,wordlist,md5,wordlist,6,070484,Stage 1: Dictionary Attack,serial,0.028,75840,070484,1,1.0,1.0,2708560.0,0.028,Dictionary
+wordlist_md5_len6_sample3,wordlist,md5,wordlist,6,070484,Stage 1: Dictionary Attack,parallel,0.002,9881,070484,8,13.999,1.75,4940269.0,0.002,Dictionary
+wordlist_md5_len6_sample4,wordlist,md5,wordlist,6,801020,Stage 1: Dictionary Attack,serial,0.033,95586,801020,1,1.0,1.0,2896546.0,0.033,Dictionary
+wordlist_md5_len6_sample4,wordlist,md5,wordlist,6,801020,Stage 1: Dictionary Attack,parallel,0.005,62770,801020,8,6.6,0.825,12554311.0,0.005,Dictionary
+wordlist_md5_len6_sample5,wordlist,md5,wordlist,6,301278,Stage 1: Dictionary Attack,serial,0.028,80056,301278,1,1.0,1.0,2859155.0,0.028,Dictionary
+wordlist_md5_len6_sample5,wordlist,md5,wordlist,6,301278,Stage 1: Dictionary Attack,parallel,0.004,55899,301278,8,7.0,0.875,13974930.0,0.004,Dictionary
+wordlist_md5_len6_sample6,wordlist,md5,wordlist,6,dodo12,Stage 1: Dictionary Attack,serial,0.022,62998,dodo12,1,1.0,1.0,2863536.0,0.022,Dictionary
+wordlist_md5_len6_sample6,wordlist,md5,wordlist,6,dodo12,Stage 1: Dictionary Attack,parallel,0.002,5331,dodo12,8,11.001,1.375,2665693.0,0.002,Dictionary
+wordlist_md5_len6_sample7,wordlist,md5,wordlist,6,200386,Stage 1: Dictionary Attack,serial,0.014,37450,200386,1,1.0,1.0,2674966.0,0.014,Dictionary
+wordlist_md5_len6_sample7,wordlist,md5,wordlist,6,200386,Stage 1: Dictionary Attack,parallel,0.001,642,200386,8,14.001,1.75,642047.0,0.001,Dictionary
+wordlist_md5_len6_sample8,wordlist,md5,wordlist,6,a1234b,Stage 1: Dictionary Attack,serial,0.025,69774,a1234b,1,1.0,1.0,2790976.0,0.025,Dictionary
+wordlist_md5_len6_sample8,wordlist,md5,wordlist,6,a1234b,Stage 1: Dictionary Attack,parallel,0.004,68858,a1234b,8,6.25,0.781,17214722.0,0.004,Dictionary
+wordlist_md5_len6_sample9,wordlist,md5,wordlist,6,alvina,Stage 1: Dictionary Attack,serial,0.021,60603,alvina,1,1.0,1.0,2885870.0,0.021,Dictionary
+wordlist_md5_len6_sample9,wordlist,md5,wordlist,6,alvina,Stage 1: Dictionary Attack,parallel,0.006,94969,alvina,8,3.5,0.437,15828056.0,0.006,Dictionary
+wordlist_md5_len6_sample10,wordlist,md5,wordlist,6,310594,Stage 1: Dictionary Attack,serial,0.026,75144,310594,1,1.0,1.0,2890151.0,0.026,Dictionary
+wordlist_md5_len6_sample10,wordlist,md5,wordlist,6,310594,Stage 1: Dictionary Attack,parallel,0.002,1530,310594,8,12.999,1.625,764964.0,0.002,Dictionary
+wordlist_md5_len7_sample1,wordlist,md5,wordlist,7,bengal1,Stage 1: Dictionary Attack,serial,0.031,90339,bengal1,1,1.0,1.0,2914171.0,0.031,Dictionary
+wordlist_md5_len7_sample1,wordlist,md5,wordlist,7,bengal1,Stage 1: Dictionary Attack,parallel,0.003,27652,bengal1,8,10.334,1.292,9218001.0,0.003,Dictionary
+wordlist_md5_len7_sample2,wordlist,md5,wordlist,7,uzumaki,Stage 1: Dictionary Attack,serial,0.004,12795,uzumaki,1,1.0,1.0,3198791.0,0.004,Dictionary
+wordlist_md5_len7_sample2,wordlist,md5,wordlist,7,uzumaki,Stage 1: Dictionary Attack,parallel,0.001,3693,uzumaki,8,4.0,0.5,3693268.0,0.001,Dictionary
+wordlist_md5_len7_sample3,wordlist,md5,wordlist,7,bianca1,Stage 1: Dictionary Attack,serial,0.002,3758,bianca1,1,1.0,1.0,1879136.0,0.002,Dictionary
+wordlist_md5_len7_sample3,wordlist,md5,wordlist,7,bianca1,Stage 1: Dictionary Attack,parallel,0.003,25743,bianca1,8,0.667,0.083,8580940.0,0.003,Dictionary
+wordlist_md5_len7_sample4,wordlist,md5,wordlist,7,Hershey,Stage 1: Dictionary Attack,serial,0.022,60865,Hershey,1,1.0,1.0,2766582.0,0.022,Dictionary
+wordlist_md5_len7_sample4,wordlist,md5,wordlist,7,Hershey,Stage 1: Dictionary Attack,parallel,0.006,78682,Hershey,8,3.667,0.458,13113575.0,0.006,Dictionary
+wordlist_md5_len7_sample5,wordlist,md5,wordlist,7,contra1,Stage 1: Dictionary Attack,serial,0.031,90489,contra1,1,1.0,1.0,2918987.0,0.031,Dictionary
+wordlist_md5_len7_sample5,wordlist,md5,wordlist,7,contra1,Stage 1: Dictionary Attack,parallel,0.003,25912,contra1,8,10.333,1.292,8637273.0,0.003,Dictionary
+wordlist_md5_len7_sample6,wordlist,md5,wordlist,7,may1994,Stage 1: Dictionary Attack,serial,0.024,68832,may1994,1,1.0,1.0,2868008.0,0.024,Dictionary
+wordlist_md5_len7_sample6,wordlist,md5,wordlist,7,may1994,Stage 1: Dictionary Attack,parallel,0.005,63475,may1994,8,4.8,0.6,12694709.0,0.005,Dictionary
+wordlist_md5_len7_sample7,wordlist,md5,wordlist,7,daisy09,Stage 1: Dictionary Attack,serial,0.033,94310,daisy09,1,1.0,1.0,2857879.0,0.033,Dictionary
+wordlist_md5_len7_sample7,wordlist,md5,wordlist,7,daisy09,Stage 1: Dictionary Attack,parallel,0.004,46885,daisy09,8,8.25,1.031,11720702.0,0.004,Dictionary
+wordlist_md5_len7_sample8,wordlist,md5,wordlist,7,heaven5,Stage 1: Dictionary Attack,serial,0.032,89951,heaven5,1,1.0,1.0,2810963.0,0.032,Dictionary
+wordlist_md5_len7_sample8,wordlist,md5,wordlist,7,heaven5,Stage 1: Dictionary Attack,parallel,0.003,21699,heaven5,8,10.667,1.333,7232949.0,0.003,Dictionary
+wordlist_md5_len7_sample9,wordlist,md5,wordlist,7,mommy24,Stage 1: Dictionary Attack,serial,0.02,58078,mommy24,1,1.0,1.0,2903903.0,0.02,Dictionary
+wordlist_md5_len7_sample9,wordlist,md5,wordlist,7,mommy24,Stage 1: Dictionary Attack,parallel,0.006,82774,mommy24,8,3.333,0.417,13795570.0,0.006,Dictionary
+wordlist_md5_len7_sample10,wordlist,md5,wordlist,7,eternal,Stage 1: Dictionary Attack,serial,0.003,8436,eternal,1,1.0,1.0,2811980.0,0.003,Dictionary
+wordlist_md5_len7_sample10,wordlist,md5,wordlist,7,eternal,Stage 1: Dictionary Attack,parallel,0.005,59633,eternal,8,0.6,0.075,11926896.0,0.005,Dictionary
+wordlist_md5_len8_sample1,wordlist,md5,wordlist,8,latitude,Stage 1: Dictionary Attack,serial,0.007,22405,latitude,1,1.0,1.0,3200728.0,0.007,Dictionary
+wordlist_md5_len8_sample1,wordlist,md5,wordlist,8,latitude,Stage 1: Dictionary Attack,parallel,0.005,68483,latitude,8,1.4,0.175,13696940.0,0.005,Dictionary
+wordlist_md5_len8_sample2,wordlist,md5,wordlist,8,arcangel,Stage 1: Dictionary Attack,serial,0.004,11426,arcangel,1,1.0,1.0,2856537.0,0.004,Dictionary
+wordlist_md5_len8_sample2,wordlist,md5,wordlist,8,arcangel,Stage 1: Dictionary Attack,parallel,0.006,82002,arcangel,8,0.667,0.083,13666904.0,0.006,Dictionary
+wordlist_md5_len8_sample3,wordlist,md5,wordlist,8,sydney13,Stage 1: Dictionary Attack,serial,0.026,72984,sydney13,1,1.0,1.0,2807074.0,0.026,Dictionary
+wordlist_md5_len8_sample3,wordlist,md5,wordlist,8,sydney13,Stage 1: Dictionary Attack,parallel,0.007,96020,sydney13,8,3.714,0.464,13717203.0,0.007,Dictionary
+wordlist_md5_len8_sample4,wordlist,md5,wordlist,8,lolipop2,Stage 1: Dictionary Attack,serial,0.021,59957,lolipop2,1,1.0,1.0,2855108.0,0.021,Dictionary
+wordlist_md5_len8_sample4,wordlist,md5,wordlist,8,lolipop2,Stage 1: Dictionary Attack,parallel,0.005,75677,lolipop2,8,4.2,0.525,15135775.0,0.005,Dictionary
+wordlist_md5_len8_sample5,wordlist,md5,wordlist,8,bonefish,Stage 1: Dictionary Attack,serial,0.03,85288,bonefish,1,1.0,1.0,2842936.0,0.03,Dictionary
+wordlist_md5_len8_sample5,wordlist,md5,wordlist,8,bonefish,Stage 1: Dictionary Attack,parallel,0.005,74694,bonefish,8,6.0,0.75,14939170.0,0.005,Dictionary
+wordlist_md5_len8_sample6,wordlist,md5,wordlist,8,01021995,Stage 1: Dictionary Attack,serial,0.022,61438,01021995,1,1.0,1.0,2792657.0,0.022,Dictionary
+wordlist_md5_len8_sample6,wordlist,md5,wordlist,8,01021995,Stage 1: Dictionary Attack,parallel,0.005,85982,01021995,8,4.4,0.55,17196826.0,0.005,Dictionary
+wordlist_md5_len8_sample7,wordlist,md5,wordlist,8,wannabe1,Stage 1: Dictionary Attack,serial,0.014,39529,wannabe1,1,1.0,1.0,2823512.0,0.014,Dictionary
+wordlist_md5_len8_sample7,wordlist,md5,wordlist,8,wannabe1,Stage 1: Dictionary Attack,parallel,0.002,15651,wannabe1,8,7.0,0.875,7825134.0,0.002,Dictionary
+wordlist_md5_len8_sample8,wordlist,md5,wordlist,8,rebecca7,Stage 1: Dictionary Attack,serial,0.019,53522,rebecca7,1,1.0,1.0,2816939.0,0.019,Dictionary
+wordlist_md5_len8_sample8,wordlist,md5,wordlist,8,rebecca7,Stage 1: Dictionary Attack,parallel,0.003,28868,rebecca7,8,6.333,0.792,9622599.0,0.003,Dictionary
+wordlist_md5_len8_sample9,wordlist,md5,wordlist,8,Sunshine,Stage 1: Dictionary Attack,serial,0.003,8645,Sunshine,1,1.0,1.0,2881647.0,0.003,Dictionary
+wordlist_md5_len8_sample9,wordlist,md5,wordlist,8,Sunshine,Stage 1: Dictionary Attack,parallel,0.005,65651,Sunshine,8,0.6,0.075,13129899.0,0.005,Dictionary
+wordlist_md5_len8_sample10,wordlist,md5,wordlist,8,schastie,Stage 1: Dictionary Attack,serial,0.026,74292,schastie,1,1.0,1.0,2857382.0,0.026,Dictionary
+wordlist_md5_len8_sample10,wordlist,md5,wordlist,8,schastie,Stage 1: Dictionary Attack,parallel,0.007,96455,schastie,8,3.714,0.464,13779346.0,0.007,Dictionary

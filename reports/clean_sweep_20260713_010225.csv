@@ -1,0 +1,277 @@
+case,source,hash_type,charset,password_length,plaintext,stage,threads,median_seconds,speedup,efficiency,rate_hashes_per_second,median_seconds_clean,stage_short
+digit_md5_len4,generated,md5,digit,4,9998,Brute Force Attack,1,0.004,1.0,1.0,2499782.0,0.004,Brute Force
+digit_md5_len4,generated,md5,digit,4,9998,Brute Force Attack,2,0.002,2.0,1.0,4997362.0,0.002,Brute Force
+digit_md5_len4,generated,md5,digit,4,9998,Brute Force Attack,4,0.001,4.0,1.0,9979723.0,0.001,Brute Force
+digit_md5_len4,generated,md5,digit,4,9998,Brute Force Attack,8,0.0,0.0,0.0,0.0,,Brute Force
+digit_md5_len5,generated,md5,digit,5,99998,Brute Force Attack,1,0.036,0.972,0.972,2777749.0,0.036,Brute Force
+digit_md5_len5,generated,md5,digit,5,99998,Brute Force Attack,2,0.018,1.944,0.972,5518128.0,0.018,Brute Force
+digit_md5_len5,generated,md5,digit,5,99998,Brute Force Attack,4,0.01,3.5,0.875,9999910.0,0.01,Brute Force
+digit_md5_len5,generated,md5,digit,5,99998,Brute Force Attack,8,0.005,7.0,0.875,18531376.0,0.005,Brute Force
+digit_md5_len6,generated,md5,digit,6,100002,Brute Force Attack,1,0.036,1.083,1.083,2777860.0,0.036,Brute Force
+digit_md5_len6,generated,md5,digit,6,100002,Brute Force Attack,2,0.041,0.951,0.476,4754717.0,0.041,Brute Force
+digit_md5_len6,generated,md5,digit,6,100002,Brute Force Attack,4,0.037,1.054,0.264,10970677.0,0.037,Brute Force
+digit_md5_len6,generated,md5,digit,6,100002,Brute Force Attack,8,0.044,0.886,0.111,17009397.0,0.044,Brute Force
+digit_md5_len7,generated,md5,digit,7,0100000,Brute Force Attack,1,0.038,0.974,0.974,2631598.0,0.038,Brute Force
+digit_md5_len7,generated,md5,digit,7,0100000,Brute Force Attack,2,0.036,1.028,0.514,5490609.0,0.036,Brute Force
+digit_md5_len7,generated,md5,digit,7,0100000,Brute Force Attack,4,0.037,1.0,0.25,10690639.0,0.037,Brute Force
+digit_md5_len7,generated,md5,digit,7,0100000,Brute Force Attack,8,0.042,0.881,0.11,16899216.0,0.042,Brute Force
+digit_md5_len8,generated,md5,digit,8,00100000,Brute Force Attack,1,0.065,0.554,0.554,1538476.0,0.065,Brute Force
+digit_md5_len8,generated,md5,digit,8,00100000,Brute Force Attack,2,0.054,0.667,0.333,3473099.0,0.054,Brute Force
+digit_md5_len8,generated,md5,digit,8,00100000,Brute Force Attack,4,0.055,0.655,0.164,7421427.0,0.055,Brute Force
+digit_md5_len8,generated,md5,digit,8,00100000,Brute Force Attack,8,0.06,0.6,0.075,13259179.0,0.06,Brute Force
+alpha_md5_len4,generated,md5,alpha,4,frye,Brute Force Attack,1,0.036,1.0,1.0,2777805.0,0.036,Brute Force
+alpha_md5_len4,generated,md5,alpha,4,frye,Brute Force Attack,2,0.037,0.973,0.486,5436441.0,0.037,Brute Force
+alpha_md5_len4,generated,md5,alpha,4,frye,Brute Force Attack,4,0.037,0.973,0.243,10681504.0,0.037,Brute Force
+alpha_md5_len4,generated,md5,alpha,4,frye,Brute Force Attack,8,0.021,1.714,0.214,17544076.0,0.021,Brute Force
+alpha_md5_len5,generated,md5,alpha,5,afrye,Brute Force Attack,1,0.039,0.949,0.949,2564126.0,0.039,Brute Force
+alpha_md5_len5,generated,md5,alpha,5,afrye,Brute Force Attack,2,0.038,0.974,0.487,5261071.0,0.038,Brute Force
+alpha_md5_len5,generated,md5,alpha,5,afrye,Brute Force Attack,4,0.04,0.925,0.231,10006385.0,0.04,Brute Force
+alpha_md5_len5,generated,md5,alpha,5,afrye,Brute Force Attack,8,0.043,0.86,0.108,15724105.0,0.043,Brute Force
+alpha_md5_len6,generated,md5,alpha,6,aafrye,Brute Force Attack,1,0.129,0.279,0.279,775202.0,0.129,Brute Force
+alpha_md5_len6,generated,md5,alpha,6,aafrye,Brute Force Attack,2,0.085,0.424,0.212,2311152.0,0.085,Brute Force
+alpha_md5_len6,generated,md5,alpha,6,aafrye,Brute Force Attack,4,0.063,0.571,0.143,6143845.0,0.063,Brute Force
+alpha_md5_len6,generated,md5,alpha,6,aafrye,Brute Force Attack,8,0.068,0.529,0.066,10829090.0,0.068,Brute Force
+alpha_md5_len7,generated,md5,alpha,7,aaafrye,Brute Force Attack,1,2.447,0.015,0.015,40867.0,2.447,Brute Force
+alpha_md5_len7,generated,md5,alpha,7,aaafrye,Brute Force Attack,2,1.262,0.029,0.014,157254.0,1.262,Brute Force
+alpha_md5_len7,generated,md5,alpha,7,aaafrye,Brute Force Attack,4,0.682,0.053,0.013,576413.0,0.682,Brute Force
+alpha_md5_len7,generated,md5,alpha,7,aaafrye,Brute Force Attack,8,0.475,0.076,0.009,1419910.0,0.475,Brute Force
+alnum_md5_len4,generated,md5,alnum,4,cff2,Brute Force Attack,1,0.037,0.973,0.973,2702734.0,0.037,Brute Force
+alnum_md5_len4,generated,md5,alnum,4,cff2,Brute Force Attack,2,0.037,0.973,0.486,5402765.0,0.037,Brute Force
+alnum_md5_len4,generated,md5,alnum,4,cff2,Brute Force Attack,4,0.04,0.9,0.225,10056760.0,0.04,Brute Force
+alnum_md5_len4,generated,md5,alnum,4,cff2,Brute Force Attack,8,0.051,0.706,0.088,17563806.0,0.051,Brute Force
+alnum_md5_len5,generated,md5,alnum,5,acff2,Brute Force Attack,1,0.054,0.685,0.685,1851874.0,0.054,Brute Force
+alnum_md5_len5,generated,md5,alnum,5,acff2,Brute Force Attack,2,0.046,0.804,0.402,4332739.0,0.046,Brute Force
+alnum_md5_len5,generated,md5,alnum,5,acff2,Brute Force Attack,4,0.044,0.841,0.21,8989288.0,0.044,Brute Force
+alnum_md5_len5,generated,md5,alnum,5,acff2,Brute Force Attack,8,0.055,0.673,0.084,16009562.0,0.055,Brute Force
+alnum_md5_len6,generated,md5,alnum,6,aacff2,Brute Force Attack,1,0.686,0.052,0.052,145774.0,0.686,Brute Force
+alnum_md5_len6,generated,md5,alnum,6,aacff2,Brute Force Attack,2,0.377,0.095,0.048,521602.0,0.377,Brute Force
+alnum_md5_len6,generated,md5,alnum,6,aacff2,Brute Force Attack,4,0.213,0.169,0.042,1845710.0,0.213,Brute Force
+alnum_md5_len6,generated,md5,alnum,6,aacff2,Brute Force Attack,8,0.165,0.218,0.027,4278777.0,0.165,Brute Force
+special_md5_len4,generated,md5,special,4,++++,Brute Force Attack,1,0.014,0.929,0.929,2744012.0,0.014,Brute Force
+special_md5_len4,generated,md5,special,4,++++,Brute Force Attack,2,0.007,1.857,0.929,5488024.0,0.007,Brute Force
+special_md5_len4,generated,md5,special,4,++++,Brute Force Attack,4,0.004,3.25,0.813,7979103.0,0.004,Brute Force
+special_md5_len4,generated,md5,special,4,++++,Brute Force Attack,8,0.003,4.333,0.542,12242581.0,0.003,Brute Force
+special_md5_len5,generated,md5,special,5,#(&#=,Brute Force Attack,1,0.036,0.972,0.972,2777805.0,0.036,Brute Force
+special_md5_len5,generated,md5,special,5,#(&#=,Brute Force Attack,2,0.036,0.972,0.486,5561137.0,0.036,Brute Force
+special_md5_len5,generated,md5,special,5,#(&#=,Brute Force Attack,4,0.036,0.972,0.243,11143385.0,0.036,Brute Force
+special_md5_len5,generated,md5,special,5,#(&#=,Brute Force Attack,8,0.015,2.333,0.292,17933941.0,0.015,Brute Force
+special_md5_len6,generated,md5,special,6,!#(&#=,Brute Force Attack,1,0.038,0.947,0.947,2631614.0,0.038,Brute Force
+special_md5_len6,generated,md5,special,6,!#(&#=,Brute Force Attack,2,0.037,0.973,0.486,5356306.0,0.037,Brute Force
+special_md5_len6,generated,md5,special,6,!#(&#=,Brute Force Attack,4,0.038,0.947,0.237,10468892.0,0.038,Brute Force
+special_md5_len6,generated,md5,special,6,!#(&#=,Brute Force Attack,8,0.047,0.766,0.096,16709003.0,0.047,Brute Force
+special_md5_len7,generated,md5,special,7,!!#(&#=,Brute Force Attack,1,0.068,0.529,0.529,1470606.0,0.068,Brute Force
+special_md5_len7,generated,md5,special,7,!!#(&#=,Brute Force Attack,2,0.053,0.679,0.34,3782474.0,0.053,Brute Force
+special_md5_len7,generated,md5,special,7,!!#(&#=,Brute Force Attack,4,0.049,0.735,0.184,8332873.0,0.049,Brute Force
+special_md5_len7,generated,md5,special,7,!!#(&#=,Brute Force Attack,8,0.056,0.643,0.08,13834359.0,0.056,Brute Force
+special_md5_len8,generated,md5,special,8,!!!#(&#=,Brute Force Attack,1,0.477,0.075,0.075,209646.0,0.477,Brute Force
+special_md5_len8,generated,md5,special,8,!!!#(&#=,Brute Force Attack,2,0.26,0.138,0.069,769781.0,0.26,Brute Force
+special_md5_len8,generated,md5,special,8,!!!#(&#=,Brute Force Attack,4,0.152,0.237,0.059,2586102.0,0.152,Brute Force
+special_md5_len8,generated,md5,special,8,!!!#(&#=,Brute Force Attack,8,0.137,0.263,0.033,5162707.0,0.137,Brute Force
+all_md5_len4,generated,md5,all,4,arx8,Brute Force Attack,1,0.045,0.822,0.822,2222241.0,0.045,Brute Force
+all_md5_len4,generated,md5,all,4,arx8,Brute Force Attack,2,0.041,0.902,0.451,4865375.0,0.041,Brute Force
+all_md5_len4,generated,md5,all,4,arx8,Brute Force Attack,4,0.041,0.902,0.226,9755685.0,0.041,Brute Force
+all_md5_len4,generated,md5,all,4,arx8,Brute Force Attack,8,0.054,0.685,0.086,16125437.0,0.054,Brute Force
+all_md5_len5,generated,md5,all,5,aarx8,Brute Force Attack,1,0.808,0.045,0.045,123764.0,0.808,Brute Force
+all_md5_len5,generated,md5,all,5,aarx8,Brute Force Attack,2,0.424,0.085,0.042,467238.0,0.424,Brute Force
+all_md5_len5,generated,md5,all,5,aarx8,Brute Force Attack,4,0.254,0.142,0.035,1529534.0,0.254,Brute Force
+all_md5_len5,generated,md5,all,5,aarx8,Brute Force Attack,8,0.233,0.155,0.019,4122162.0,0.233,Brute Force
+wordlist_md5_len4_sample1,wordlist,md5,wordlist,4,puff,Dictionary Attack,1,0.034,1.029,1.029,2883134.0,0.034,Dictionary
+wordlist_md5_len4_sample1,wordlist,md5,wordlist,4,puff,Dictionary Attack,2,0.017,2.059,1.029,5710308.0,0.017,Dictionary
+wordlist_md5_len4_sample1,wordlist,md5,wordlist,4,puff,Dictionary Attack,4,0.008,4.375,1.094,11434681.0,0.008,Dictionary
+wordlist_md5_len4_sample1,wordlist,md5,wordlist,4,puff,Dictionary Attack,8,0.005,7.0,0.875,18075448.0,0.005,Dictionary
+wordlist_md5_len4_sample2,wordlist,md5,wordlist,4,1025,Dictionary Attack,1,0.008,1.0,1.0,2761661.0,0.008,Dictionary
+wordlist_md5_len4_sample2,wordlist,md5,wordlist,4,1025,Dictionary Attack,2,0.008,1.0,0.5,5411195.0,0.008,Dictionary
+wordlist_md5_len4_sample2,wordlist,md5,wordlist,4,1025,Dictionary Attack,4,0.008,1.0,0.25,9041741.0,0.008,Dictionary
+wordlist_md5_len4_sample2,wordlist,md5,wordlist,4,1025,Dictionary Attack,8,0.005,1.6,0.2,13960480.0,0.005,Dictionary
+wordlist_md5_len4_sample3,wordlist,md5,wordlist,4,sven,Dictionary Attack,1,0.018,0.944,0.944,2787462.0,0.018,Dictionary
+wordlist_md5_len4_sample3,wordlist,md5,wordlist,4,sven,Dictionary Attack,2,0.0,0.0,0.0,0.0,,Dictionary
+wordlist_md5_len4_sample3,wordlist,md5,wordlist,4,sven,Dictionary Attack,4,0.0,0.0,0.0,0.0,,Dictionary
+wordlist_md5_len4_sample3,wordlist,md5,wordlist,4,sven,Dictionary Attack,8,0.0,0.0,0.0,0.0,,Dictionary
+wordlist_md5_len4_sample4,wordlist,md5,wordlist,4,8787,Dictionary Attack,1,0.022,1.0,1.0,2839672.0,0.022,Dictionary
+wordlist_md5_len4_sample4,wordlist,md5,wordlist,4,8787,Dictionary Attack,2,0.005,4.4,2.2,5124483.0,0.005,Dictionary
+wordlist_md5_len4_sample4,wordlist,md5,wordlist,4,8787,Dictionary Attack,4,0.005,4.4,1.1,10064850.0,0.005,Dictionary
+wordlist_md5_len4_sample4,wordlist,md5,wordlist,4,8787,Dictionary Attack,8,0.0,0.0,0.0,0.0,,Dictionary
+wordlist_md5_len4_sample5,wordlist,md5,wordlist,4,vika,Dictionary Attack,1,0.004,1.25,1.25,2959862.0,0.004,Dictionary
+wordlist_md5_len4_sample5,wordlist,md5,wordlist,4,vika,Dictionary Attack,2,0.004,1.25,0.625,5934223.0,0.004,Dictionary
+wordlist_md5_len4_sample5,wordlist,md5,wordlist,4,vika,Dictionary Attack,4,0.004,1.25,0.312,11904653.0,0.004,Dictionary
+wordlist_md5_len4_sample5,wordlist,md5,wordlist,4,vika,Dictionary Attack,8,0.005,1.0,0.125,17721394.0,0.005,Dictionary
+wordlist_md5_len4_sample6,wordlist,md5,wordlist,4,file,Dictionary Attack,1,0.021,1.0,1.0,2874632.0,0.021,Dictionary
+wordlist_md5_len4_sample6,wordlist,md5,wordlist,4,file,Dictionary Attack,2,0.004,5.25,2.625,5536821.0,0.004,Dictionary
+wordlist_md5_len4_sample6,wordlist,md5,wordlist,4,file,Dictionary Attack,4,0.004,5.25,1.312,10968737.0,0.004,Dictionary
+wordlist_md5_len4_sample6,wordlist,md5,wordlist,4,file,Dictionary Attack,8,0.004,5.25,0.656,16956218.0,0.004,Dictionary
+wordlist_md5_len4_sample7,wordlist,md5,wordlist,4,tiff,Dictionary Attack,1,0.019,1.0,1.0,2832834.0,0.019,Dictionary
+wordlist_md5_len4_sample7,wordlist,md5,wordlist,4,tiff,Dictionary Attack,2,0.002,9.501,4.75,3891782.0,0.002,Dictionary
+wordlist_md5_len4_sample7,wordlist,md5,wordlist,4,tiff,Dictionary Attack,4,0.002,9.501,2.375,7132017.0,0.002,Dictionary
+wordlist_md5_len4_sample7,wordlist,md5,wordlist,4,tiff,Dictionary Attack,8,0.002,9.499,1.187,15735265.0,0.002,Dictionary
+wordlist_md5_len4_sample8,wordlist,md5,wordlist,4,1987,Dictionary Attack,1,0.001,1.0,1.0,2564574.0,0.001,Dictionary
+wordlist_md5_len4_sample8,wordlist,md5,wordlist,4,1987,Dictionary Attack,2,0.001,1.0,0.5,4327314.0,0.001,Dictionary
+wordlist_md5_len4_sample8,wordlist,md5,wordlist,4,1987,Dictionary Attack,4,0.001,1.0,0.25,9706389.0,0.001,Dictionary
+wordlist_md5_len4_sample8,wordlist,md5,wordlist,4,1987,Dictionary Attack,8,0.002,0.5,0.063,7645054.0,0.002,Dictionary
+wordlist_md5_len4_sample9,wordlist,md5,wordlist,4,1918,Dictionary Attack,1,0.028,1.0,1.0,2807369.0,0.028,Dictionary
+wordlist_md5_len4_sample9,wordlist,md5,wordlist,4,1918,Dictionary Attack,2,0.011,2.545,1.273,5439923.0,0.011,Dictionary
+wordlist_md5_len4_sample9,wordlist,md5,wordlist,4,1918,Dictionary Attack,4,0.001,27.995,6.999,14548586.0,0.001,Dictionary
+wordlist_md5_len4_sample9,wordlist,md5,wordlist,4,1918,Dictionary Attack,8,0.001,28.002,3.5,24920806.0,0.001,Dictionary
+wordlist_md5_len4_sample10,wordlist,md5,wordlist,4,9000,Dictionary Attack,1,0.025,1.0,1.0,2875589.0,0.025,Dictionary
+wordlist_md5_len4_sample10,wordlist,md5,wordlist,4,9000,Dictionary Attack,2,0.008,3.125,1.563,5633823.0,0.008,Dictionary
+wordlist_md5_len4_sample10,wordlist,md5,wordlist,4,9000,Dictionary Attack,4,0.008,3.125,0.781,11001439.0,0.008,Dictionary
+wordlist_md5_len4_sample10,wordlist,md5,wordlist,4,9000,Dictionary Attack,8,0.005,5.0,0.625,18681463.0,0.005,Dictionary
+wordlist_md5_len5_sample1,wordlist,md5,wordlist,5,spice,Dictionary Attack,1,0.008,1.0,1.0,2815161.0,0.008,Dictionary
+wordlist_md5_len5_sample1,wordlist,md5,wordlist,5,spice,Dictionary Attack,2,0.008,1.0,0.5,5630405.0,0.008,Dictionary
+wordlist_md5_len5_sample1,wordlist,md5,wordlist,5,spice,Dictionary Attack,4,0.008,1.0,0.25,11062392.0,0.008,Dictionary
+wordlist_md5_len5_sample1,wordlist,md5,wordlist,5,spice,Dictionary Attack,8,0.005,1.6,0.2,18994365.0,0.005,Dictionary
+wordlist_md5_len5_sample2,wordlist,md5,wordlist,5,lanie,Dictionary Attack,1,0.023,1.0,1.0,2776913.0,0.023,Dictionary
+wordlist_md5_len5_sample2,wordlist,md5,wordlist,5,lanie,Dictionary Attack,2,0.005,4.6,2.3,5558273.0,0.005,Dictionary
+wordlist_md5_len5_sample2,wordlist,md5,wordlist,5,lanie,Dictionary Attack,4,0.005,4.6,1.15,10673465.0,0.005,Dictionary
+wordlist_md5_len5_sample2,wordlist,md5,wordlist,5,lanie,Dictionary Attack,8,0.001,23.002,2.875,9208667.0,0.001,Dictionary
+wordlist_md5_len5_sample3,wordlist,md5,wordlist,5,monty,Dictionary Attack,1,0.004,1.0,1.0,2423031.0,0.004,Dictionary
+wordlist_md5_len5_sample3,wordlist,md5,wordlist,5,monty,Dictionary Attack,2,0.004,1.0,0.5,4637060.0,0.004,Dictionary
+wordlist_md5_len5_sample3,wordlist,md5,wordlist,5,monty,Dictionary Attack,4,0.003,1.333,0.333,12854910.0,0.003,Dictionary
+wordlist_md5_len5_sample3,wordlist,md5,wordlist,5,monty,Dictionary Attack,8,0.004,1.0,0.125,16466481.0,0.004,Dictionary
+wordlist_md5_len5_sample4,wordlist,md5,wordlist,5,jeans,Dictionary Attack,1,0.035,1.0,1.0,2850812.0,0.035,Dictionary
+wordlist_md5_len5_sample4,wordlist,md5,wordlist,5,jeans,Dictionary Attack,2,0.018,1.944,0.972,5483628.0,0.018,Dictionary
+wordlist_md5_len5_sample4,wordlist,md5,wordlist,5,jeans,Dictionary Attack,4,0.009,3.889,0.972,11052812.0,0.009,Dictionary
+wordlist_md5_len5_sample4,wordlist,md5,wordlist,5,jeans,Dictionary Attack,8,0.005,7.0,0.875,15469646.0,0.005,Dictionary
+wordlist_md5_len5_sample5,wordlist,md5,wordlist,5,44444,Dictionary Attack,1,0.001,1.0,1.0,2188159.0,0.001,Dictionary
+wordlist_md5_len5_sample5,wordlist,md5,wordlist,5,44444,Dictionary Attack,2,0.001,1.0,0.5,4340315.0,0.001,Dictionary
+wordlist_md5_len5_sample5,wordlist,md5,wordlist,5,44444,Dictionary Attack,4,0.001,1.0,0.25,12238887.0,0.001,Dictionary
+wordlist_md5_len5_sample5,wordlist,md5,wordlist,5,44444,Dictionary Attack,8,0.001,1.0,0.125,20004680.0,0.001,Dictionary
+wordlist_md5_len5_sample6,wordlist,md5,wordlist,5,robin,Dictionary Attack,1,0.002,0.5,0.5,2090652.0,0.002,Dictionary
+wordlist_md5_len5_sample6,wordlist,md5,wordlist,5,robin,Dictionary Attack,2,0.002,0.5,0.25,4682339.0,0.002,Dictionary
+wordlist_md5_len5_sample6,wordlist,md5,wordlist,5,robin,Dictionary Attack,4,0.002,0.5,0.125,8145119.0,0.002,Dictionary
+wordlist_md5_len5_sample6,wordlist,md5,wordlist,5,robin,Dictionary Attack,8,0.002,0.5,0.063,15920654.0,0.002,Dictionary
+wordlist_md5_len5_sample7,wordlist,md5,wordlist,5,swiss,Dictionary Attack,1,0.025,1.0,1.0,2807656.0,0.025,Dictionary
+wordlist_md5_len5_sample7,wordlist,md5,wordlist,5,swiss,Dictionary Attack,2,0.007,3.571,1.786,5806597.0,0.007,Dictionary
+wordlist_md5_len5_sample7,wordlist,md5,wordlist,5,swiss,Dictionary Attack,4,0.008,3.125,0.781,10627512.0,0.008,Dictionary
+wordlist_md5_len5_sample7,wordlist,md5,wordlist,5,swiss,Dictionary Attack,8,0.003,8.333,1.042,18937201.0,0.003,Dictionary
+wordlist_md5_len5_sample8,wordlist,md5,wordlist,5,ben10,Dictionary Attack,1,0.01,0.9,0.9,2612102.0,0.01,Dictionary
+wordlist_md5_len5_sample8,wordlist,md5,wordlist,5,ben10,Dictionary Attack,2,0.009,1.0,0.5,5812626.0,0.009,Dictionary
+wordlist_md5_len5_sample8,wordlist,md5,wordlist,5,ben10,Dictionary Attack,4,0.0,0.0,0.0,0.0,,Dictionary
+wordlist_md5_len5_sample8,wordlist,md5,wordlist,5,ben10,Dictionary Attack,8,0.001,9.001,1.125,12638916.0,0.001,Dictionary
+wordlist_md5_len5_sample9,wordlist,md5,wordlist,5,sarge,Dictionary Attack,1,0.017,1.0,1.0,2918477.0,0.017,Dictionary
+wordlist_md5_len5_sample9,wordlist,md5,wordlist,5,sarge,Dictionary Attack,2,0.018,0.944,0.472,5469684.0,0.018,Dictionary
+wordlist_md5_len5_sample9,wordlist,md5,wordlist,5,sarge,Dictionary Attack,4,0.009,1.889,0.472,10987590.0,0.009,Dictionary
+wordlist_md5_len5_sample9,wordlist,md5,wordlist,5,sarge,Dictionary Attack,8,0.006,2.833,0.354,16268866.0,0.006,Dictionary
+wordlist_md5_len5_sample10,wordlist,md5,wordlist,5,lorie,Dictionary Attack,1,0.033,1.03,1.03,2805940.0,0.033,Dictionary
+wordlist_md5_len5_sample10,wordlist,md5,wordlist,5,lorie,Dictionary Attack,2,0.015,2.267,1.133,5685894.0,0.015,Dictionary
+wordlist_md5_len5_sample10,wordlist,md5,wordlist,5,lorie,Dictionary Attack,4,0.007,4.857,1.214,9915043.0,0.007,Dictionary
+wordlist_md5_len5_sample10,wordlist,md5,wordlist,5,lorie,Dictionary Attack,8,0.003,11.333,1.417,12506913.0,0.003,Dictionary
+wordlist_md5_len6_sample1,wordlist,md5,wordlist,6,zoulou,Dictionary Attack,1,0.015,1.067,1.067,2987312.0,0.015,Dictionary
+wordlist_md5_len6_sample1,wordlist,md5,wordlist,6,zoulou,Dictionary Attack,2,0.016,1.0,0.5,5613489.0,0.016,Dictionary
+wordlist_md5_len6_sample1,wordlist,md5,wordlist,6,zoulou,Dictionary Attack,4,0.007,2.286,0.571,11519658.0,0.007,Dictionary
+wordlist_md5_len6_sample1,wordlist,md5,wordlist,6,zoulou,Dictionary Attack,8,0.004,4.0,0.5,16750966.0,0.004,Dictionary
+wordlist_md5_len6_sample2,wordlist,md5,wordlist,6,pr1nce,Dictionary Attack,1,0.034,1.0,1.0,2835781.0,0.034,Dictionary
+wordlist_md5_len6_sample2,wordlist,md5,wordlist,6,pr1nce,Dictionary Attack,2,0.017,2.0,1.0,5559484.0,0.017,Dictionary
+wordlist_md5_len6_sample2,wordlist,md5,wordlist,6,pr1nce,Dictionary Attack,4,0.008,4.25,1.062,10409824.0,0.008,Dictionary
+wordlist_md5_len6_sample2,wordlist,md5,wordlist,6,pr1nce,Dictionary Attack,8,0.003,11.333,1.417,20715522.0,0.003,Dictionary
+wordlist_md5_len6_sample3,wordlist,md5,wordlist,6,070484,Dictionary Attack,1,0.027,1.037,1.037,2808894.0,0.027,Dictionary
+wordlist_md5_len6_sample3,wordlist,md5,wordlist,6,070484,Dictionary Attack,2,0.01,2.8,1.4,5264805.0,0.01,Dictionary
+wordlist_md5_len6_sample3,wordlist,md5,wordlist,6,070484,Dictionary Attack,4,0.0,0.0,0.0,0.0,,Dictionary
+wordlist_md5_len6_sample3,wordlist,md5,wordlist,6,070484,Dictionary Attack,8,0.001,28.002,3.5,4959359.0,0.001,Dictionary
+wordlist_md5_len6_sample4,wordlist,md5,wordlist,6,801020,Dictionary Attack,1,0.034,0.971,0.971,2811340.0,0.034,Dictionary
+wordlist_md5_len6_sample4,wordlist,md5,wordlist,6,801020,Dictionary Attack,2,0.016,2.062,1.031,5693926.0,0.016,Dictionary
+wordlist_md5_len6_sample4,wordlist,md5,wordlist,6,801020,Dictionary Attack,4,0.007,4.714,1.179,11822337.0,0.007,Dictionary
+wordlist_md5_len6_sample4,wordlist,md5,wordlist,6,801020,Dictionary Attack,8,0.003,11.0,1.375,20762188.0,0.003,Dictionary
+wordlist_md5_len6_sample5,wordlist,md5,wordlist,6,301278,Dictionary Attack,1,0.028,1.0,1.0,2859131.0,0.028,Dictionary
+wordlist_md5_len6_sample5,wordlist,md5,wordlist,6,301278,Dictionary Attack,2,0.011,2.545,1.273,5376586.0,0.011,Dictionary
+wordlist_md5_len6_sample5,wordlist,md5,wordlist,6,301278,Dictionary Attack,4,0.002,13.999,3.5,10433012.0,0.002,Dictionary
+wordlist_md5_len6_sample5,wordlist,md5,wordlist,6,301278,Dictionary Attack,8,0.002,14.001,1.75,14548054.0,0.002,Dictionary
+wordlist_md5_len6_sample6,wordlist,md5,wordlist,6,dodo12,Dictionary Attack,1,0.022,1.0,1.0,2863536.0,0.022,Dictionary
+wordlist_md5_len6_sample6,wordlist,md5,wordlist,6,dodo12,Dictionary Attack,2,0.005,4.4,2.2,5283131.0,0.005,Dictionary
+wordlist_md5_len6_sample6,wordlist,md5,wordlist,6,dodo12,Dictionary Attack,4,0.005,4.4,1.1,10578558.0,0.005,Dictionary
+wordlist_md5_len6_sample6,wordlist,md5,wordlist,6,dodo12,Dictionary Attack,8,0.0,0.0,0.0,0.0,,Dictionary
+wordlist_md5_len6_sample7,wordlist,md5,wordlist,6,200386,Dictionary Attack,1,0.013,1.077,1.077,2880767.0,0.013,Dictionary
+wordlist_md5_len6_sample7,wordlist,md5,wordlist,6,200386,Dictionary Attack,2,0.014,1.0,0.5,5355380.0,0.014,Dictionary
+wordlist_md5_len6_sample7,wordlist,md5,wordlist,6,200386,Dictionary Attack,4,0.005,2.8,0.7,9177028.0,0.005,Dictionary
+wordlist_md5_len6_sample7,wordlist,md5,wordlist,6,200386,Dictionary Attack,8,0.0,0.0,0.0,0.0,,Dictionary
+wordlist_md5_len6_sample8,wordlist,md5,wordlist,6,a1234b,Dictionary Attack,1,0.025,1.0,1.0,2790949.0,0.025,Dictionary
+wordlist_md5_len6_sample8,wordlist,md5,wordlist,6,a1234b,Dictionary Attack,2,0.008,3.125,1.563,4931313.0,0.008,Dictionary
+wordlist_md5_len6_sample8,wordlist,md5,wordlist,6,a1234b,Dictionary Attack,4,0.008,3.125,0.781,10375509.0,0.008,Dictionary
+wordlist_md5_len6_sample8,wordlist,md5,wordlist,6,a1234b,Dictionary Attack,8,0.004,6.25,0.781,14082431.0,0.004,Dictionary
+wordlist_md5_len6_sample9,wordlist,md5,wordlist,6,alvina,Dictionary Attack,1,0.021,1.0,1.0,2885837.0,0.021,Dictionary
+wordlist_md5_len6_sample9,wordlist,md5,wordlist,6,alvina,Dictionary Attack,2,0.004,5.25,2.625,5360819.0,0.004,Dictionary
+wordlist_md5_len6_sample9,wordlist,md5,wordlist,6,alvina,Dictionary Attack,4,0.004,5.25,1.313,10507885.0,0.004,Dictionary
+wordlist_md5_len6_sample9,wordlist,md5,wordlist,6,alvina,Dictionary Attack,8,0.004,5.25,0.656,20362012.0,0.004,Dictionary
+wordlist_md5_len6_sample10,wordlist,md5,wordlist,6,310594,Dictionary Attack,1,0.026,1.0,1.0,2890151.0,0.026,Dictionary
+wordlist_md5_len6_sample10,wordlist,md5,wordlist,6,310594,Dictionary Attack,2,0.009,2.889,1.444,5708738.0,0.009,Dictionary
+wordlist_md5_len6_sample10,wordlist,md5,wordlist,6,310594,Dictionary Attack,4,0.0,0.0,0.0,0.0,,Dictionary
+wordlist_md5_len6_sample10,wordlist,md5,wordlist,6,310594,Dictionary Attack,8,0.001,26.002,3.25,2093152.0,0.001,Dictionary
+wordlist_md5_len7_sample1,wordlist,md5,wordlist,7,bengal1,Dictionary Attack,1,0.031,1.0,1.0,2914171.0,0.031,Dictionary
+wordlist_md5_len7_sample1,wordlist,md5,wordlist,7,bengal1,Dictionary Attack,2,0.015,2.067,1.033,5394715.0,0.015,Dictionary
+wordlist_md5_len7_sample1,wordlist,md5,wordlist,7,bengal1,Dictionary Attack,4,0.006,5.167,1.292,11127089.0,0.006,Dictionary
+wordlist_md5_len7_sample1,wordlist,md5,wordlist,7,bengal1,Dictionary Attack,8,0.001,30.995,3.874,19982684.0,0.001,Dictionary
+wordlist_md5_len7_sample2,wordlist,md5,wordlist,7,uzumaki,Dictionary Attack,1,0.005,0.8,0.8,2559063.0,0.005,Dictionary
+wordlist_md5_len7_sample2,wordlist,md5,wordlist,7,uzumaki,Dictionary Attack,2,0.005,0.8,0.4,5118327.0,0.005,Dictionary
+wordlist_md5_len7_sample2,wordlist,md5,wordlist,7,uzumaki,Dictionary Attack,4,0.005,0.8,0.2,10354963.0,0.005,Dictionary
+wordlist_md5_len7_sample2,wordlist,md5,wordlist,7,uzumaki,Dictionary Attack,8,0.001,4.0,0.5,1758127.0,0.001,Dictionary
+wordlist_md5_len7_sample3,wordlist,md5,wordlist,7,bianca1,Dictionary Attack,1,0.001,2.0,2.0,3758272.0,0.001,Dictionary
+wordlist_md5_len7_sample3,wordlist,md5,wordlist,7,bianca1,Dictionary Attack,2,0.001,2.0,1.0,7566744.0,0.001,Dictionary
+wordlist_md5_len7_sample3,wordlist,md5,wordlist,7,bianca1,Dictionary Attack,4,0.001,2.0,0.5,13048835.0,0.001,Dictionary
+wordlist_md5_len7_sample3,wordlist,md5,wordlist,7,bianca1,Dictionary Attack,8,0.002,1.0,0.125,13426473.0,0.002,Dictionary
+wordlist_md5_len7_sample4,wordlist,md5,wordlist,7,Hershey,Dictionary Attack,1,0.021,1.048,1.048,2898346.0,0.021,Dictionary
+wordlist_md5_len7_sample4,wordlist,md5,wordlist,7,Hershey,Dictionary Attack,2,0.004,5.5,2.75,5458320.0,0.004,Dictionary
+wordlist_md5_len7_sample4,wordlist,md5,wordlist,7,Hershey,Dictionary Attack,4,0.004,5.5,1.375,10360383.0,0.004,Dictionary
+wordlist_md5_len7_sample4,wordlist,md5,wordlist,7,Hershey,Dictionary Attack,8,0.006,3.667,0.458,15616891.0,0.006,Dictionary
+wordlist_md5_len7_sample5,wordlist,md5,wordlist,7,contra1,Dictionary Attack,1,0.032,0.969,0.969,2827797.0,0.032,Dictionary
+wordlist_md5_len7_sample5,wordlist,md5,wordlist,7,contra1,Dictionary Attack,2,0.014,2.214,1.107,5813168.0,0.014,Dictionary
+wordlist_md5_len7_sample5,wordlist,md5,wordlist,7,contra1,Dictionary Attack,4,0.006,5.167,1.292,10369094.0,0.006,Dictionary
+wordlist_md5_len7_sample5,wordlist,md5,wordlist,7,contra1,Dictionary Attack,8,0.002,15.501,1.938,13318465.0,0.002,Dictionary
+wordlist_md5_len7_sample6,wordlist,md5,wordlist,7,may1994,Dictionary Attack,1,0.024,1.0,1.0,2867980.0,0.024,Dictionary
+wordlist_md5_len7_sample6,wordlist,md5,wordlist,7,may1994,Dictionary Attack,2,0.007,3.429,1.714,5410881.0,0.007,Dictionary
+wordlist_md5_len7_sample6,wordlist,md5,wordlist,7,may1994,Dictionary Attack,4,0.007,3.429,0.857,10298759.0,0.007,Dictionary
+wordlist_md5_len7_sample6,wordlist,md5,wordlist,7,may1994,Dictionary Attack,8,0.003,8.0,1.0,18504537.0,0.003,Dictionary
+wordlist_md5_len7_sample7,wordlist,md5,wordlist,7,daisy09,Dictionary Attack,1,0.034,0.971,0.971,2773830.0,0.034,Dictionary
+wordlist_md5_len7_sample7,wordlist,md5,wordlist,7,daisy09,Dictionary Attack,2,0.016,2.062,1.031,5647426.0,0.016,Dictionary
+wordlist_md5_len7_sample7,wordlist,md5,wordlist,7,daisy09,Dictionary Attack,4,0.007,4.714,1.179,10430903.0,0.007,Dictionary
+wordlist_md5_len7_sample7,wordlist,md5,wordlist,7,daisy09,Dictionary Attack,8,0.003,11.0,1.375,16311553.0,0.003,Dictionary
+wordlist_md5_len7_sample8,wordlist,md5,wordlist,7,heaven5,Dictionary Attack,1,0.032,1.0,1.0,2810984.0,0.032,Dictionary
+wordlist_md5_len7_sample8,wordlist,md5,wordlist,7,heaven5,Dictionary Attack,2,0.015,2.133,1.067,5406429.0,0.015,Dictionary
+wordlist_md5_len7_sample8,wordlist,md5,wordlist,7,heaven5,Dictionary Attack,4,0.006,5.334,1.333,10035829.0,0.006,Dictionary
+wordlist_md5_len7_sample8,wordlist,md5,wordlist,7,heaven5,Dictionary Attack,8,0.001,32.002,4.0,15002087.0,0.001,Dictionary
+wordlist_md5_len7_sample9,wordlist,md5,wordlist,7,mommy24,Dictionary Attack,1,0.021,0.952,0.952,2765600.0,0.021,Dictionary
+wordlist_md5_len7_sample9,wordlist,md5,wordlist,7,mommy24,Dictionary Attack,2,0.003,6.667,3.333,5659627.0,0.003,Dictionary
+wordlist_md5_len7_sample9,wordlist,md5,wordlist,7,mommy24,Dictionary Attack,4,0.003,6.667,1.667,9701265.0,0.003,Dictionary
+wordlist_md5_len7_sample9,wordlist,md5,wordlist,7,mommy24,Dictionary Attack,8,0.004,5.0,0.625,16572463.0,0.004,Dictionary
+wordlist_md5_len7_sample10,wordlist,md5,wordlist,7,eternal,Dictionary Attack,1,0.003,1.0,1.0,2811980.0,0.003,Dictionary
+wordlist_md5_len7_sample10,wordlist,md5,wordlist,7,eternal,Dictionary Attack,2,0.003,1.0,0.5,5634961.0,0.003,Dictionary
+wordlist_md5_len7_sample10,wordlist,md5,wordlist,7,eternal,Dictionary Attack,4,0.003,1.0,0.25,12056249.0,0.003,Dictionary
+wordlist_md5_len7_sample10,wordlist,md5,wordlist,7,eternal,Dictionary Attack,8,0.003,1.0,0.125,20598523.0,0.003,Dictionary
+wordlist_md5_len8_sample1,wordlist,md5,wordlist,8,latitude,Dictionary Attack,1,0.008,0.875,0.875,2800661.0,0.008,Dictionary
+wordlist_md5_len8_sample1,wordlist,md5,wordlist,8,latitude,Dictionary Attack,2,0.008,0.875,0.437,5615905.0,0.008,Dictionary
+wordlist_md5_len8_sample1,wordlist,md5,wordlist,8,latitude,Dictionary Attack,4,0.008,0.875,0.219,11199560.0,0.008,Dictionary
+wordlist_md5_len8_sample1,wordlist,md5,wordlist,8,latitude,Dictionary Attack,8,0.004,1.75,0.219,20934520.0,0.004,Dictionary
+wordlist_md5_len8_sample2,wordlist,md5,wordlist,8,arcangel,Dictionary Attack,1,0.004,1.0,1.0,2856367.0,0.004,Dictionary
+wordlist_md5_len8_sample2,wordlist,md5,wordlist,8,arcangel,Dictionary Attack,2,0.004,1.0,0.5,6112079.0,0.004,Dictionary
+wordlist_md5_len8_sample2,wordlist,md5,wordlist,8,arcangel,Dictionary Attack,4,0.004,1.0,0.25,11486963.0,0.004,Dictionary
+wordlist_md5_len8_sample2,wordlist,md5,wordlist,8,arcangel,Dictionary Attack,8,0.006,0.667,0.083,16057388.0,0.006,Dictionary
+wordlist_md5_len8_sample3,wordlist,md5,wordlist,8,sydney13,Dictionary Attack,1,0.026,1.0,1.0,2807074.0,0.026,Dictionary
+wordlist_md5_len8_sample3,wordlist,md5,wordlist,8,sydney13,Dictionary Attack,2,0.008,3.25,1.625,5662823.0,0.008,Dictionary
+wordlist_md5_len8_sample3,wordlist,md5,wordlist,8,sydney13,Dictionary Attack,4,0.009,2.889,0.722,9996084.0,0.009,Dictionary
+wordlist_md5_len8_sample3,wordlist,md5,wordlist,8,sydney13,Dictionary Attack,8,0.004,6.5,0.813,18095483.0,0.004,Dictionary
+wordlist_md5_len8_sample4,wordlist,md5,wordlist,8,lolipop2,Dictionary Attack,1,0.021,1.0,1.0,2855108.0,0.021,Dictionary
+wordlist_md5_len8_sample4,wordlist,md5,wordlist,8,lolipop2,Dictionary Attack,2,0.004,5.25,2.625,4752311.0,0.004,Dictionary
+wordlist_md5_len8_sample4,wordlist,md5,wordlist,8,lolipop2,Dictionary Attack,4,0.004,5.25,1.313,9918128.0,0.004,Dictionary
+wordlist_md5_len8_sample4,wordlist,md5,wordlist,8,lolipop2,Dictionary Attack,8,0.005,4.2,0.525,17147625.0,0.005,Dictionary
+wordlist_md5_len8_sample5,wordlist,md5,wordlist,8,bonefish,Dictionary Attack,1,0.03,1.0,1.0,2842936.0,0.03,Dictionary
+wordlist_md5_len8_sample5,wordlist,md5,wordlist,8,bonefish,Dictionary Attack,2,0.012,2.5,1.25,5902959.0,0.012,Dictionary
+wordlist_md5_len8_sample5,wordlist,md5,wordlist,8,bonefish,Dictionary Attack,4,0.004,7.5,1.875,10134630.0,0.004,Dictionary
+wordlist_md5_len8_sample5,wordlist,md5,wordlist,8,bonefish,Dictionary Attack,8,0.006,5.0,0.625,15667390.0,0.006,Dictionary
+wordlist_md5_len8_sample6,wordlist,md5,wordlist,8,01021995,Dictionary Attack,1,0.022,1.0,1.0,2792627.0,0.022,Dictionary
+wordlist_md5_len8_sample6,wordlist,md5,wordlist,8,01021995,Dictionary Attack,2,0.004,5.5,2.75,5998077.0,0.004,Dictionary
+wordlist_md5_len8_sample6,wordlist,md5,wordlist,8,01021995,Dictionary Attack,4,0.004,5.5,1.375,11341220.0,0.004,Dictionary
+wordlist_md5_len8_sample6,wordlist,md5,wordlist,8,01021995,Dictionary Attack,8,0.005,4.4,0.55,15295650.0,0.005,Dictionary
+wordlist_md5_len8_sample7,wordlist,md5,wordlist,8,wannabe1,Dictionary Attack,1,0.014,1.0,1.0,2823512.0,0.014,Dictionary
+wordlist_md5_len8_sample7,wordlist,md5,wordlist,8,wannabe1,Dictionary Attack,2,0.014,1.0,0.5,5630000.0,0.014,Dictionary
+wordlist_md5_len8_sample7,wordlist,md5,wordlist,8,wannabe1,Dictionary Attack,4,0.006,2.333,0.583,9994763.0,0.006,Dictionary
+wordlist_md5_len8_sample7,wordlist,md5,wordlist,8,wannabe1,Dictionary Attack,8,0.001,14.001,1.75,19308399.0,0.001,Dictionary
+wordlist_md5_len8_sample8,wordlist,md5,wordlist,8,rebecca7,Dictionary Attack,1,0.019,1.0,1.0,2816939.0,0.019,Dictionary
+wordlist_md5_len8_sample8,wordlist,md5,wordlist,8,rebecca7,Dictionary Attack,2,0.001,19.001,9.501,7185521.0,0.001,Dictionary
+wordlist_md5_len8_sample8,wordlist,md5,wordlist,8,rebecca7,Dictionary Attack,4,0.002,9.501,2.375,7031010.0,0.002,Dictionary
+wordlist_md5_len8_sample8,wordlist,md5,wordlist,8,rebecca7,Dictionary Attack,8,0.002,9.501,1.188,13365969.0,0.002,Dictionary
+wordlist_md5_len8_sample9,wordlist,md5,wordlist,8,Sunshine,Dictionary Attack,1,0.003,1.0,1.0,2881647.0,0.003,Dictionary
+wordlist_md5_len8_sample9,wordlist,md5,wordlist,8,Sunshine,Dictionary Attack,2,0.003,1.0,0.5,5882626.0,0.003,Dictionary
+wordlist_md5_len8_sample9,wordlist,md5,wordlist,8,Sunshine,Dictionary Attack,4,0.003,1.0,0.25,13211241.0,0.003,Dictionary
+wordlist_md5_len8_sample9,wordlist,md5,wordlist,8,Sunshine,Dictionary Attack,8,0.003,1.0,0.125,17644543.0,0.003,Dictionary
+wordlist_md5_len8_sample10,wordlist,md5,wordlist,8,schastie,Dictionary Attack,1,0.026,1.0,1.0,2857382.0,0.026,Dictionary
+wordlist_md5_len8_sample10,wordlist,md5,wordlist,8,schastie,Dictionary Attack,2,0.009,2.889,1.444,5455773.0,0.009,Dictionary
+wordlist_md5_len8_sample10,wordlist,md5,wordlist,8,schastie,Dictionary Attack,4,0.009,2.889,0.722,10286706.0,0.009,Dictionary
+wordlist_md5_len8_sample10,wordlist,md5,wordlist,8,schastie,Dictionary Attack,8,0.005,5.2,0.65,16579821.0,0.005,Dictionary

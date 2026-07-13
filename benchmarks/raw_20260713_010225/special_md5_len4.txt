@@ -1,0 +1,64 @@
+===========================================
+   ParallelAudit (core) - OpenMP Password Auditor
+   CSE 4211 - Parallel & Distributed Processing
+===========================================
+OpenMP enabled. Max available threads: 16
+
+--- Step 1: Target hash ---
+1) Enter a hash directly
+2) Generate a hash from plaintext (Hash Generator)
+Choice [1-2]: Hash type - 1) MD5  2) SHA1 [1-2]: Enter plaintext to hash: Generated MD5 hash: f1b89141cdb7825d6a49876be05447ea
+
+Thread count to use for parallel runs [default 4]: 
+--- Stage 1: Dictionary Attack (data/wordlist.txt) ---
+
+----- Stage 1: Dictionary Attack -----
+Version      Time(s)    WordsTried     Result    
+Serial       0.036000   99839          not found 
+Parallel     0.008000   99839          not found 
+Serial rate  : 2773305 hashes/s
+Parallel rate: 12479664 hashes/s
+Threads used : 8
+Speedup      : 4.500x
+Efficiency   : 0.562 (speedup / threads)
+
+Dictionary attack did not find the password.
+Choose charset for brute force:
+  1) alpha (a-z)
+  2) digit (0-9)
+  3) alnum (a-z, 0-9)
+  4) special
+  5) all
+Choice [1-5, default 1]: Minimum brute-force length [default 1]: Maximum brute-force length [default 4]: 
+--- Stage 2: Brute Force Attack (charset size=14, lengths=4..4) ---
+Warning: brute force search space grows as base^length; large charsets/lengths will be slow.
+
+----- Stage 2: Brute Force Attack -----
+Version      Time(s)    WordsTried     Result    
+Serial       0.013000   38416          ++++      
+Parallel     0.003000   38416          ++++      
+Serial rate  : 2955074 hashes/s
+Parallel rate: 12805244 hashes/s
+Threads used : 8
+Speedup      : 4.333x
+Efficiency   : 0.542 (speedup / threads)
+
+=========== SUMMARY ===========
+Password CRACKED: "++++"  (found by: Brute Force stage)
+
+Run 1/2/4/8-thread benchmark sweep on the stage that succeeded? (y/n): 
+===== Benchmark sweep: Brute Force Attack =====
+Each result is the median of 5 measured runs after one warm-up.
+Threads    Median(s)    Speedup    Efficiency   Hashes/s      
+1          0.014000     0.929      0.929        2744012       
+2          0.007000     1.857      0.929        5488024       
+4          0.004000     3.250      0.813        7979103       
+8          0.003000     4.333      0.542        12242581      
+
+Speedup graph (scaled, max=4.33x):
+ 1 thread(s) | ########## 0.929x
+ 2 thread(s) | ##################### 1.857x
+ 4 thread(s) | ##################################### 3.250x
+ 8 thread(s) | ################################################## 4.333x
+
+Done.
